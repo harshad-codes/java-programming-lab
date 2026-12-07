@@ -1,0 +1,4 @@
+Number of Characters: 51
+Number of Words: 8
+Number of Lines: 3
+Number of Vowels: 16

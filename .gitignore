@@ -1,0 +1,10 @@
+*.class
+out/
+.idea/
+.vscode/
+*.iml
+*.zip
+*.jar
+*.docx
+*.pdf
+target/
